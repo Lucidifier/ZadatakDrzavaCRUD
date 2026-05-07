@@ -43,7 +43,10 @@ public class Drzava {
                 } else if (i==4) {
                     ResultSet rs = stmt.executeQuery("SELECT IDDrzava, Naziv FROM Drzava");
                     while (rs.next()) {
-                        System.out.printf("%d %s\n", rs.getInt("IDDrzava"), rs.getString("Naziv"));
+                        //System.out.printf("%d %s\n", rs.getInt("IDDrzava"), rs.getString("Naziv"));
+                        int id = rs.getInt("IDDrzava");
+                        String naziv = rs.getString("Naziv");
+                        System.out.println(id  + " " + naziv);
                     }
                     rs.close();
                 }else {
