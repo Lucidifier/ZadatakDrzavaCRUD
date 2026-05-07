@@ -26,6 +26,18 @@ public class Drzava {
                     System.out.println("Drzava uspjesno unesena");
                     sc.close();
                     i = 0;
+                }else if(i==2) {
+                    System.out.println("Unesi ID drzave koju zelis izmjeniti");
+                    String drzavaId = sc.nextLine();
+                    int drzavaIdInt = Integer.parseInt(drzavaId);
+                    System.out.println("Unesi novi naziv");
+                    String drzavaNaziv = sc.nextLine();
+                    int rowsAffected = stmt.executeUpdate("UPDATE Drzava SET Naziv = ('"+drzavaNaziv+"') WHERE IDDrzava = "+drzavaIdInt);
+                    System.out.println("Drzava uspjesno promjenjena");
+                    sc.close();
+                    i = 0;
+                }else if (i==3) {
+
                 }
 
             }while (i!= 0);
